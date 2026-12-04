@@ -1,5 +1,5 @@
 # Builds the Rust/wgpu shader (wasm) + Svelte frontend and publishes it to
-# GitHub Pages: https://shembou.github.io/portfolio/
+# GitHub Pages: https://shembou.github.io/
 #
 # Runs on every push to main, and can be started by hand from the Actions tab.
 name: Deploy to GitHub Pages
@@ -59,7 +59,8 @@ jobs:
       - name: Build
         working-directory: frontend
         env:
-          BASE_PATH: /portfolio/
+          # Repo is Shembou.github.io, so the site is served from the domain root.
+          BASE_PATH: /
         run: npm run build
 
       - uses: actions/configure-pages@v6
