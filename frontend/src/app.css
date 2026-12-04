@@ -1,0 +1,93 @@
+:root {
+  --text: #fff;
+  --text-h: #fff;
+  --bg: #0b0c10;
+  --border: #2e303a;
+  --accent: #c084fc;
+  --accent-border: rgba(192, 132, 252, 0.6);
+  --card-bg: rgba(11, 12, 16, 0.55);
+  --card-bg-hover: rgba(11, 12, 16, 0.75);
+  --card-border: rgba(255, 255, 255, 0.12);
+
+  --sans: "Monaspace Krypton", ui-monospace, Consolas, monospace;
+  --heading: var(--sans);
+  --mono: var(--sans);
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+  }
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0;
+  @media (max-width: 1024px) {
+    font-size: 22px;
+  }
+}
+
+#app {
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+#content {
+  position: relative;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  padding: 96px 32px 128px;
+  transition:
+    opacity 0.4s ease,
+    visibility 0.4s;
+
+  @media (max-width: 1024px) {
+    gap: 40px;
+    padding: 48px 20px 112px;
+  }
+
+  &.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
