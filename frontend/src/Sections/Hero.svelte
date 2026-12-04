@@ -6,7 +6,8 @@
   <h1>Shembou</h1>
   <a class="github" href={GITHUB_URL} target="_blank" rel="noreferrer">
     <svg class="icon" role="presentation" aria-hidden="true">
-      <use href="/icons.svg#github-icon"></use>
+      <!-- BASE_URL so this still resolves when the site lives under /portfolio/. -->
+      <use href="{import.meta.env.BASE_URL}icons.svg#github-icon"></use>
     </svg>
     GitHub
   </a>
